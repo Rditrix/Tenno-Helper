@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "1.0.0",
   "url": "https://github.com/Rditrix/Tenno-Helper/releases/latest",
-  "notes": "Tenno小助手 0.9 測試版"
+  "notes": "Tenno小助手 1.0 正式版：總覽卡片可以自己挑組合、世界任務改版、分享版改成資料夾版（比較不會被防毒誤判）。從舊版換過來，記得把設定檔搬到新資料夾（看 README）。"
 }
