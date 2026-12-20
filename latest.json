@@ -1,5 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://github.com/Rditrix/Tenno-Helper/releases/latest",
-  "notes": "Tenno小助手 1.0 正式版：總覽卡片可以自己挑組合、世界任務改版、分享版改成資料夾版（比較不會被防毒誤判）。從舊版換過來，記得把設定檔搬到新資料夾（看 README）。"
+  "notes": "一鍵更新、已賣出按鈕、修好紫卡範圍和 market 名字連不上等問題。從 1.0 換過來要手動一次：先關掉小助手，把新資料夾裡的東西全部蓋過去舊的資料夾，設定會留著。",
+  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.1/Tenno-Helper.zip",
+  "sha256": "14d4cac686b289db7386b9c52c7d7e9ff218cbca10dd321cbf552083454e6be9",
+  "size": 42262495
 }
