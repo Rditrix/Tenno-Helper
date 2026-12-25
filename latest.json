@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://github.com/Rditrix/Tenno-Helper/releases/latest",
-  "notes": "修好讀不到自己在 market 掛的 MOD、賦能等單；記住視窗大小；讀條按任意鍵略過；新增匿名使用統計（預設關）。",
-  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.2/Tenno-Helper.zip",
-  "sha256": "1118706e4f41f5b0f22b90ab16977b55d4406709c40a3ea7160182fbba365147",
-  "size": 42315977
+  "notes": "查價補了 587 樣商品去哪拿；資料庫多了「道具」；集團商店有圖；世界任務多了深度探研、時空探研；修好關了通知還是一直叫。",
+  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.3/Tenno-Helper.zip",
+  "sha256": "a2c84e37d0ae4d0e07f2f0eb9fa2454985080e6763391591125c9c1653711177",
+  "size": 50578264
 }
