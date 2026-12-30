@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://github.com/Rditrix/Tenno-Helper/releases/latest",
-  "notes": "查價補了 587 樣商品去哪拿；資料庫多了「道具」；集團商店有圖；世界任務多了深度探研、時空探研；修好關了通知還是一直叫。",
-  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.3/Tenno-Helper.zip",
-  "sha256": "a2c84e37d0ae4d0e07f2f0eb9fa2454985080e6763391591125c9c1653711177",
-  "size": 50578264
+  "notes": "遺物價值排行、整套還是零件分開買比價、記憶體用量降低、釣魚時段會自己更新。DC 群開了，裡面有 2.0 預告片。",
+  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.4/Tenno-Helper.zip",
+  "sha256": "172f176cae418cb6b5bdb6879a601475b4af0f3f2bd2be488ee12b6bfaff3b9a",
+  "size": 51919441
 }
