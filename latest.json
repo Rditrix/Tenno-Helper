@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://github.com/Rditrix/Tenno-Helper/releases/latest",
-  "notes": "遺物價值排行、整套還是零件分開買比價、記憶體用量降低、釣魚時段會自己更新。DC 群開了，裡面有 2.0 預告片。",
-  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.4/Tenno-Helper.zip",
-  "sha256": "172f176cae418cb6b5bdb6879a601475b4af0f3f2bd2be488ee12b6bfaff3b9a",
-  "size": 51919441
+  "notes": "複製訊息改成 market 的格式並註明程式名稱，紫卡查價放慢",
+  "zip": "https://github.com/Rditrix/Tenno-Helper/releases/download/v1.0.5/Tenno-Helper.zip",
+  "sha256": "91576c30daeafb76f126dcd1674ed01aa99b6dc51dc29f11ab7ca1c8aa47be5f",
+  "size": 51921470
 }
